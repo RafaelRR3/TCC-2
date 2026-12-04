@@ -1,0 +1,17 @@
+
+# Stack: Python 3.15
+# Leitura e extração de texto dos PDFs
+PyMuPDF
+
+# Construção, análise e busca em grafos
+networkx
+
+# Simulações de dados, combates e probabilidade
+numpy
+
+# Visualização dos caminhos e do grafo
+matplotlib
+
+# Testes automatizados e qualidade do código
+pytest
+ruff
